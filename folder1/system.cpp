@@ -7,6 +7,7 @@ System::System(int particleNumber, double sideLength, double timeStep, double no
     this->timeStep = timeStep;
     this->sideLength = sideLength;
     this->simulationBox = Box(sideLength, sideLength, 0, 0);
+    this->particles.resize(particleNumber);
     std::cout << "I am constructing the System!" << std::endl;
 }
 

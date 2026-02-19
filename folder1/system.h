@@ -3,7 +3,7 @@
 
 #include <vector>
 #include "box.h"
-//#include "particle.h"
+#include "particle.h"
 
 class System {
 public:
@@ -14,7 +14,7 @@ public:
     double timeStep;
     double sideLength;
     Box simulationBox;     // simulation space
-    //std::vector<Particle> particles; // list of particles
+    std::vector<Particle> particles; // list of particles
      // update dynamics
 };
 
