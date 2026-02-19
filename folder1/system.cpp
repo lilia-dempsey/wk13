@@ -2,14 +2,13 @@
 #include <random>
 #include "system.h"
 
-System::System(int particleNumber, double sideLength, double timeStep, double noiseStrength) {
+System::System(int particleNumber, double sideLength, double timeStep, double noiseStrength, int seed) {
     this->particleNumber = particleNumber;
     this->noiseStrength = noiseStrength;
     this->timeStep = timeStep;
     this->sideLength = sideLength;
     this->simulationBox = Box(sideLength, sideLength, 0, 0);
     this->particles.resize(particleNumber);
-    int seed = 1234;
     this->gen = std::mt19937(seed);
     std::cout << "I am constructing the System!" << std::endl;
 }

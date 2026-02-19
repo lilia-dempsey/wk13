@@ -10,7 +10,7 @@
 
 class System {
 public:
-    System(int particleNumber, double sideLength, double timeStep, double noiseStrength);              // constructor
+    System(int particleNumber, double sideLength, double timeStep, double noiseStrength, int seed);              // constructor
     void updateRule();
     double uniform(double min, double max);
     void randomStart();
