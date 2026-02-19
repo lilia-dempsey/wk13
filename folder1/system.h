@@ -7,7 +7,7 @@
 
 class System {
 public:
-    System();              // constructor
+    System(int particleNumber, double sideLength, double timeStep, double noiseStrength);              // constructor
 
     int particleNumber;    // number of particles
     double noiseStrength;  // noise in Vicsek model
