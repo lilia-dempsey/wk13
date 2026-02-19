@@ -1,7 +1,10 @@
+#include <iostream>
 #include "system.h"
 
 int main() {
-    System mySystem;
+    System mySystem(100, 20.0, 0.5, 0.1);
     mySystem.updateRule();
+    std::cout << "Particle number: " << mySystem.particleNumber << std::endl;
+    std::cout << "Noise strength: " << mySystem.noiseStrength << std::endl;
     return 0;
 }
