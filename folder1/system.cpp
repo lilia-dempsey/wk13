@@ -4,6 +4,8 @@
 System::System(int particleNumber, double sideLength, double timeStep, double noiseStrength) {
     this->particleNumber = particleNumber;
     this->noiseStrength = noiseStrength;
+    this->timeStep = timeStep;
+    this->sideLength = sideLength;
     std::cout << "I am constructing the System!" << std::endl;
 }
 
