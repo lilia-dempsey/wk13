@@ -2,7 +2,7 @@
 #define SYSTEM_H
 
 #include <vector>
-//#include "box.h"
+#include "box.h"
 //#include "particle.h"
 
 class System {
@@ -13,7 +13,7 @@ public:
     double noiseStrength;  // noise in Vicsek model
     double timeStep;
     double sideLength;
-    //Box simulationBox;     // simulation space
+    Box simulationBox;     // simulation space
     //std::vector<Particle> particles; // list of particles
      // update dynamics
 };

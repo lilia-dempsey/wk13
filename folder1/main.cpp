@@ -6,5 +6,6 @@ int main() {
     mySystem.updateRule();
     std::cout << "Particle number: " << mySystem.particleNumber << std::endl;
     std::cout << "Noise strength: " << mySystem.noiseStrength << std::endl;
+    std::cout << "The system has a simulation box of side " << mySystem.simulationBox.getSidex() << std::endl;
     return 0;
 }
