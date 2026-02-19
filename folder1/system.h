@@ -3,6 +3,8 @@
 
 #include <vector>
 #include <random>
+#include <fstream>
+#include <string>
 #include "box.h"
 #include "particle.h"
 
@@ -12,6 +14,7 @@ public:
     void updateRule();
     double uniform(double min, double max);
     void randomStart();
+    void saveConfig(const std::string &filename);
     int particleNumber;    // number of particles
     double noiseStrength;  // noise in Vicsek model
     double timeStep;
