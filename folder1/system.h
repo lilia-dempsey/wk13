@@ -11,6 +11,7 @@ public:
     System(int particleNumber, double sideLength, double timeStep, double noiseStrength);              // constructor
     void updateRule();
     double uniform(double min, double max);
+    void randomStart();
     int particleNumber;    // number of particles
     double noiseStrength;  // noise in Vicsek model
     double timeStep;
