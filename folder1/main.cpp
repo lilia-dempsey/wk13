@@ -1,7 +1,8 @@
 #include <iostream>
+#include <cstdlib>
 #include "system.h"
 
-int main() {
+int main(int argc, char* argv[]) {
     System mySystem(100, 20.0, 0.5, 0.1, 1234);
     mySystem.randomStart();
     mySystem.saveConfig("init.conf");
