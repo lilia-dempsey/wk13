@@ -1,0 +1,6 @@
+# compiled files
+*.o
+
+# executables
+program
+a.out
